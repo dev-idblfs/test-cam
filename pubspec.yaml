@@ -1,0 +1,22 @@
+name: scalp_scope
+description: USB microscope preview and local photo capture.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.14.0 <4.0.0'
+  flutter: '>=3.50.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  uvccamera: 0.0.13
+  permission_handler: ^12.0.1
+  gal: ^2.3.2
+  external_camera_ios:
+    path: packages/external_camera_ios
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true

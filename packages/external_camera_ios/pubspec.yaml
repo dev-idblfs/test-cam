@@ -1,0 +1,14 @@
+name: external_camera_ios
+description: External-only AVFoundation UVC camera bridge for Scalp Scope.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: ExternalCameraPlugin

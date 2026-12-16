@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ST301 microscope, 05e3:f12b. Other UVC devices can be opened inside the app. -->
+    <usb-device vendor-id="1507" product-id="61739" />
+</resources>
